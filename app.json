@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Email_Classification_App",
+    "slug": "email-classification-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "notification": {
+      "icon": "./assets/not_logo.png"
+    },
+    "plugins": [
+      "@react-native-google-signin/google-signin",
+      [
+        "expo-camera"
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos to upload and analyze emails from images.",
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to capture images for analysis."
+        }
+      ]
+    ],
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.emailclassificationapp",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.emailclassificationapp",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "API_URL": "http://192.168.100.46:5000",
+      "OPENAI_API_KEY": "",
+      "eas": {
+        "projectId": "40f7bb6c-8b55-4c84-82ab-7e922e3b222f"
+      }
+    },
+    "owner": "rzasu1999"
+  }
+}

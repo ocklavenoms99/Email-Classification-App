@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "724544742824",
+    "project_id": "emailclassificationapp",
+    "storage_bucket": "emailclassificationapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724544742824:android:9c3d8f8f309a85ff97a99d",
+        "android_client_info": {
+          "package_name": "com.emailclassificationapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "724544742824-v55vjrmni99kr3lhlqsbeqh0csho4e5c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emailclassificationapp",
+        "certificate_hash": "77C9F1405B4D5A7E9CDFB9A3E3040498DAAFB92C"
+          }
+        },
+        {
+          "client_id": "724544742824-7v8m02k80at11pmif896o76n7m9ous8p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfVGqxqKG7X00Iu2kxooROr_RWUmFSsgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "724544742824-7v8m02k80at11pmif896o76n7m9ous8p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
